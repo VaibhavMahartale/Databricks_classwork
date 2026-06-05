@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,gender,dob,mobile_number,email,city,state,country,customer_since_date,branch_id,status
+C0001,Arjun,Sharma,M,1982-04-08,9819600133,arjun.sharma1@example.com,Kochi,Kerala,India,2019-12-04,B012,Active
+C0002,Sonal,Rao,F,2000-04-23,9402654235,sonal.rao2@example.com,Nagpur,Maharashtra,India,2025-07-08,B001,Active
+C0003,Arjun,Singh,M,1971-06-28,9781618495,arjun.singh3@example.com,Chennai,Tamil Nadu,India,2022-10-09,B007,Active
+C0004,Kriti,Iyer,F,1969-01-22,9164752553,kriti.iyer4@example.com,Kochi,Kerala,India,2020-05-03,B012,Active
+C0005,Rahul,Singh,M,1975-09-24,9835030564,rahul.singh5@example.com,Jaipur,Rajasthan,India,2020-03-15,B010,Active
+C0006,Diya,Iyer,F,1985-04-21,9423884969,diya.iyer6@example.com,Jaipur,Rajasthan,India,2024-07-21,B010,Active
+C0007,Vikram,Nair,M,1973-09-16,9269166978,vikram.nair7@example.com,Delhi,Delhi,India,2018-01-28,B004,Active
+C0008,Pooja,Bose,F,1972-11-18,9627048281,pooja.bose8@example.com,Nagpur,Maharashtra,India,2021-11-11,B001,Active
+C0009,Amit,Chopra,M,1977-03-12,9095701543,amit.chopra9@example.com,Jaipur,Rajasthan,India,2019-09-25,B010,Inactive
+C0010,Ananya,Reddy,F,1970-02-24,9227824896,ananya.reddy10@example.com,Jaipur,Rajasthan,India,2024-02-25,B010,Active
+C0011,Rohan,Bose,M,1977-12-10,9871331509,rohan.bose11@example.com,Kochi,Kerala,India,2023-11-21,B012,Active
+C0012,Mansi,Reddy,F,1979-01-03,9518347382,mansi.reddy12@example.com,Jaipur,Rajasthan,India,2017-04-03,B010,Inactive
+C0013,Yash,Menon,M,1980-08-26,9656670106,yash.menon13@example.com,Kolkata,West Bengal,India,2023-04-04,B008,Active
+C0014,Meera,Mehta,F,1977-04-18,9731781080,meera.mehta14@example.com,Delhi,Delhi,India,2024-03-14,B004,Active
+C0015,Aditya,Reddy,M,1991-08-16,9064746872,aditya.reddy15@example.com,Pune,Maharashtra,India,2020-07-02,B003,Active
+C0016,Priya,Joshi,F,1968-10-24,9097882081,priya.joshi16@example.com,Delhi,Delhi,India,2025-01-24,B004,Active
+C0017,Akash,Singh,M,1969-11-28,9939909169,akash.singh17@example.com,Jaipur,Rajasthan,India,2020-07-04,B010,Inactive
+C0018,Kriti,Chopra,F,1981-04-22,9475107991,kriti.chopra18@example.com,Hyderabad,Telangana,India,2022-04-09,B006,Active
+C0019,Aditya,Bose,M,1997-05-05,9278498084,aditya.bose19@example.com,Delhi,Delhi,India,2022-02-08,B004,Active
+C0020,Ishita,Wadhankar,F,1972-02-24,9353487401,ishita.wadhankar20@example.com,Bengaluru,Karnataka,India,2025-03-09,B005,Active
+C0021,Sameer,Khan,M,1965-06-25,9786801128,sameer.khan21@example.com,Nagpur,Maharashtra,India,2019-11-09,B001,Active
+C0022,Ananya,Nair,F,2000-03-14,9053315869,ananya.nair22@example.com,Jaipur,Rajasthan,India,2019-01-10,B010,Active
+C0023,Reyansh,Reddy,M,1976-07-01,9634216073,reyansh.reddy23@example.com,Pune,Maharashtra,India,2019-12-11,B003,Active
+C0024,Priya,Mishra,F,1984-04-08,9414586850,priya.mishra24@example.com,Hyderabad,Telangana,India,2017-11-07,B006,Active
+C0025,Arjun,Khan,M,2002-05-02,9569816934,arjun.khan25@example.com,Pune,Maharashtra,India,2018-10-14,B003,Active
+C0026,Ananya,Agarwal,F,1998-09-22,9595148465,ananya.agarwal26@example.com,Nagpur,Maharashtra,India,2020-06-14,B001,Active
+C0027,Vikram,Joshi,M,1973-04-14,9994680443,vikram.joshi27@example.com,Ahmedabad,Gujarat,India,2023-11-24,B009,Inactive
+C0028,Shreya,Menon,F,1985-08-15,9214895134,shreya.menon28@example.com,Jaipur,Rajasthan,India,2024-11-07,B010,Active
+C0029,Kunal,Iyer,M,1966-01-08,9769367632,kunal.iyer29@example.com,Pune,Maharashtra,India,2024-10-28,B003,Active
+C0030,Aadhya,Mehta,F,1979-03-26,9172788957,aadhya.mehta30@example.com,Chennai,Tamil Nadu,India,2025-08-02,B007,Active
+C0031,Dev,Chopra,M,2000-08-06,9487347143,dev.chopra31@example.com,Chennai,Tamil Nadu,India,2024-08-09,B007,Active
+C0032,Pooja,Kulkarni,F,1999-02-05,9316658760,pooja.kulkarni32@example.com,Hyderabad,Telangana,India,2019-04-13,B006,Active
+C0033,Rohan,Agarwal,M,2002-12-01,9466889373,rohan.agarwal33@example.com,Chennai,Tamil Nadu,India,2023-08-01,B007,Inactive
+C0034,Pooja,Agarwal,F,1966-07-11,9298069901,pooja.agarwal34@example.com,Kolkata,West Bengal,India,2023-12-06,B008,Active
+C0035,Sameer,Wadhankar,M,1976-01-09,9564641708,sameer.wadhankar35@example.com,Kolkata,West Bengal,India,2023-06-07,B008,Active
+C0036,Ananya,Nair,F,1969-11-02,9923271937,ananya.nair36@example.com,Delhi,Delhi,India,2017-04-07,B004,Active
+C0037,Rahul,Nair,M,2003-10-24,9049663193,rahul.nair37@example.com,Pune,Maharashtra,India,2018-03-10,B003,Active
+C0038,Ishita,Joshi,F,2003-02-26,9518506716,ishita.joshi38@example.com,Lucknow,Uttar Pradesh,India,2017-06-18,B011,Active
+C0039,Nikhil,Mishra,M,1974-07-06,9877694531,nikhil.mishra39@example.com,Kochi,Kerala,India,2025-11-09,B012,Active
+C0040,Pooja,Mishra,F,1994-10-20,9527354549,pooja.mishra40@example.com,Delhi,Delhi,India,2023-06-01,B004,Active
+C0041,Rahul,Bose,M,1998-04-03,9377701436,rahul.bose41@example.com,Nagpur,Maharashtra,India,2020-12-14,B001,Active
+C0042,Sneha,Joshi,F,2002-06-16,9855744431,sneha.joshi42@example.com,Lucknow,Uttar Pradesh,India,2025-09-12,B011,Active
+C0043,Rohan,Kulkarni,M,1999-12-06,9989413435,rohan.kulkarni43@example.com,Mumbai,Maharashtra,India,2020-04-24,B002,Active
+C0044,Neha,Joshi,F,1999-03-09,9271094777,neha.joshi44@example.com,Nagpur,Maharashtra,India,2017-01-18,B001,Active
+C0045,Siddharth,Gupta,M,1981-08-04,9022941318,siddharth.gupta45@example.com,Nagpur,Maharashtra,India,2018-07-16,B001,Active
+C0046,Shreya,Rao,F,1979-09-13,9649909133,shreya.rao46@example.com,Jaipur,Rajasthan,India,2024-08-10,B010,Active
+C0047,Rahul,Singh,M,1980-03-18,9974034471,rahul.singh47@example.com,Pune,Maharashtra,India,2018-03-01,B003,Active
+C0048,Sneha,Khan,F,2002-11-26,9242102499,sneha.khan48@example.com,Lucknow,Uttar Pradesh,India,2020-07-04,B011,Active
+C0049,Amit,Mishra,M,1994-12-10,9719065940,amit.mishra49@example.com,Mumbai,Maharashtra,India,2023-05-17,B002,Active
+C0050,Diya,Reddy,F,2001-10-01,9278742967,diya.reddy50@example.com,Lucknow,Uttar Pradesh,India,2021-10-02,B011,Active
+C0051,Aditya,Verma,M,1991-06-11,9746807154,aditya.verma51@example.com,Hyderabad,Telangana,India,2018-03-11,B006,Active
+C0052,Meera,Mehta,F,1997-01-22,9859770348,meera.mehta52@example.com,Chennai,Tamil Nadu,India,2025-08-14,B007,Active
+C0053,Reyansh,Joshi,M,1996-02-01,9086131712,reyansh.joshi53@example.com,Kolkata,West Bengal,India,2020-12-06,B008,Active
+C0054,Aarti,Joshi,F,1982-07-27,9263982146,aarti.joshi54@example.com,Ahmedabad,Gujarat,India,2024-08-08,B009,Active
+C0055,Siddharth,Chopra,M,1965-05-24,9727875588,siddharth.chopra55@example.com,Bengaluru,Karnataka,India,2021-10-19,B005,Inactive
+C0056,Tanya,Mishra,F,1977-12-08,9057662702,tanya.mishra56@example.com,Hyderabad,Telangana,India,2023-04-28,B006,Active
+C0057,Saurabh,Menon,M,1971-08-04,9621745961,saurabh.menon57@example.com,Hyderabad,Telangana,India,2025-08-01,B006,Active
+C0058,Meera,Bose,F,1985-11-23,9343161172,meera.bose58@example.com,Chennai,Tamil Nadu,India,2024-09-02,B007,Active
+C0059,Amit,Sharma,M,1985-01-10,9869222196,amit.sharma59@example.com,Nagpur,Maharashtra,India,2022-06-14,B001,Active
+C0060,Swati,Reddy,F,2002-03-08,9074821759,swati.reddy60@example.com,Kolkata,West Bengal,India,2024-11-09,B008,Active
+C0061,Amit,Agarwal,M,1981-08-28,9136959440,amit.agarwal61@example.com,Kochi,Kerala,India,2021-04-13,B012,Active
+C0062,Tanya,Khan,F,2001-11-25,9439533942,tanya.khan62@example.com,Nagpur,Maharashtra,India,2017-10-24,B001,Active
+C0063,Arjun,Patel,M,1993-01-19,9456232858,arjun.patel63@example.com,Bengaluru,Karnataka,India,2022-12-05,B005,Active
+C0064,Sonal,Khan,F,1981-08-26,9171236851,sonal.khan64@example.com,Pune,Maharashtra,India,2021-12-28,B003,Active
+C0065,Vikram,Sharma,M,1999-02-15,9965137098,vikram.sharma65@example.com,Bengaluru,Karnataka,India,2022-11-24,B005,Active
+C0066,Meera,Rao,F,1969-11-27,9120047113,meera.rao66@example.com,Delhi,Delhi,India,2024-12-10,B004,Active
+C0067,Harsh,Wadhankar,M,1994-06-22,9261796405,harsh.wadhankar67@example.com,Chennai,Tamil Nadu,India,2025-07-19,B007,Active
+C0068,Priya,Mishra,F,1980-06-04,9643171390,priya.mishra68@example.com,Kolkata,West Bengal,India,2022-09-21,B008,Active
+C0069,Vivaan,Kulkarni,M,1973-10-07,9352904228,vivaan.kulkarni69@example.com,Delhi,Delhi,India,2018-09-07,B004,Active
+C0070,Pooja,Gupta,F,1966-03-01,9240268117,pooja.gupta70@example.com,Mumbai,Maharashtra,India,2022-04-19,B002,Active
+C0071,Manish,Nair,M,2002-02-15,9847007661,manish.nair71@example.com,Ahmedabad,Gujarat,India,2025-04-20,B009,Active
+C0072,Aarti,Mishra,F,1970-06-20,9985698478,aarti.mishra72@example.com,Mumbai,Maharashtra,India,2019-02-05,B002,Active
+C0073,Dev,Agarwal,M,1972-11-21,9736576615,dev.agarwal73@example.com,Mumbai,Maharashtra,India,2025-12-28,B002,Active
+C0074,Shreya,Kulkarni,F,1981-06-05,9161528098,shreya.kulkarni74@example.com,Lucknow,Uttar Pradesh,India,2024-02-03,B011,Active
+C0075,Harsh,Kulkarni,M,1972-07-12,9945198327,harsh.kulkarni75@example.com,Lucknow,Uttar Pradesh,India,2023-12-02,B011,Inactive
+C0076,Sneha,Mehta,F,2000-06-04,9899809402,sneha.mehta76@example.com,Hyderabad,Telangana,India,2021-10-08,B006,Active
+C0077,Rahul,Joshi,M,1987-01-06,9201836675,rahul.joshi77@example.com,Hyderabad,Telangana,India,2019-10-22,B006,Active
+C0078,Neha,Nair,F,1985-10-20,9901476797,neha.nair78@example.com,Bengaluru,Karnataka,India,2018-01-05,B005,Active
+C0079,Sameer,Khan,M,1997-02-12,9978403690,sameer.khan79@example.com,Delhi,Delhi,India,2023-02-10,B004,Active
+C0080,Aadhya,Iyer,F,1978-03-25,9762268388,aadhya.iyer80@example.com,Bengaluru,Karnataka,India,2021-05-11,B005,Active
+C0081,Nikhil,Singh,M,1967-07-01,9696641605,nikhil.singh81@example.com,Chennai,Tamil Nadu,India,2024-02-28,B007,Active
+C0082,Neha,Rao,F,1988-02-14,9816453521,neha.rao82@example.com,Kolkata,West Bengal,India,2018-04-14,B008,Active
+C0083,Saurabh,Mehta,M,1997-04-25,9231243292,saurabh.mehta83@example.com,Ahmedabad,Gujarat,India,2022-06-24,B009,Inactive
+C0084,Diya,Gupta,F,1996-08-25,9955271774,diya.gupta84@example.com,Lucknow,Uttar Pradesh,India,2024-11-19,B011,Active
+C0085,Rahul,Menon,M,1987-09-03,9541199867,rahul.menon85@example.com,Nagpur,Maharashtra,India,2021-08-15,B001,Active
+C0086,Kriti,Bose,F,1967-08-26,9207151820,kriti.bose86@example.com,Kochi,Kerala,India,2020-06-20,B012,Active
+C0087,Kunal,Mishra,M,1998-09-20,9665905151,kunal.mishra87@example.com,Kolkata,West Bengal,India,2019-06-12,B008,Inactive
+C0088,Mansi,Das,F,1981-12-28,9254629148,mansi.das88@example.com,Bengaluru,Karnataka,India,2019-06-03,B005,Active
+C0089,Vikram,Kulkarni,M,1998-02-21,9423573322,vikram.kulkarni89@example.com,Pune,Maharashtra,India,2023-09-12,B003,Active
+C0090,Diya,Joshi,F,1997-09-27,9929622292,diya.joshi90@example.com,Mumbai,Maharashtra,India,2025-01-22,B002,Active
+C0091,Manish,Patel,M,1988-11-24,9738347359,manish.patel91@example.com,Chennai,Tamil Nadu,India,2020-08-20,B007,Active
+C0092,Nisha,Mishra,F,1989-09-17,9924075818,nisha.mishra92@example.com,Bengaluru,Karnataka,India,2023-03-27,B005,Active
+C0093,Arjun,Joshi,M,1975-05-15,9375060685,arjun.joshi93@example.com,Mumbai,Maharashtra,India,2025-03-27,B002,Active
+C0094,Sneha,Das,F,1988-04-01,9522047277,sneha.das94@example.com,Mumbai,Maharashtra,India,2022-02-27,B002,Active
+C0095,Dev,Sharma,M,1966-05-07,9614341036,dev.sharma95@example.com,Mumbai,Maharashtra,India,2019-09-24,B002,Active
+C0096,Swati,Mishra,F,1972-08-20,9324609539,swati.mishra96@example.com,Mumbai,Maharashtra,India,2025-01-21,B002,Active
+C0097,Sameer,Gupta,M,1970-09-12,9880670654,sameer.gupta97@example.com,Lucknow,Uttar Pradesh,India,2018-09-18,B011,Active
+C0098,Aadhya,Nair,F,1987-04-24,9205852772,aadhya.nair98@example.com,Mumbai,Maharashtra,India,2018-10-24,B002,Active
+C0099,Reyansh,Singh,M,1994-01-10,9054868740,reyansh.singh99@example.com,Kochi,Kerala,India,2020-01-26,B012,Active
+C0100,Priya,Joshi,F,1968-11-11,9676527758,priya.joshi100@example.com,Hyderabad,Telangana,India,2021-02-26,B006,Active

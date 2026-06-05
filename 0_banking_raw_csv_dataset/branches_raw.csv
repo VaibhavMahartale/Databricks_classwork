@@ -1,0 +1,13 @@
+branch_id,branch_name,city,state,region,branch_open_date
+B001,Nagpur Main,Nagpur,Maharashtra,West,2010-01-01
+B002,Mumbai Central,Mumbai,Maharashtra,West,2011-05-12
+B003,Pune Hinjewadi,Pune,Maharashtra,West,2014-09-15
+B004,Delhi North,Delhi,Delhi,North,2008-03-22
+B005,Bengaluru Tech Park,Bengaluru,Karnataka,South,2015-07-25
+B006,Hyderabad Gachibowli,Hyderabad,Telangana,South,2016-11-04
+B007,Chennai T Nagar,Chennai,Tamil Nadu,South,2012-02-10
+B008,Kolkata Salt Lake,Kolkata,West Bengal,East,2009-08-18
+B009,Ahmedabad CG Road,Ahmedabad,Gujarat,West,2013-12-01
+B010,Jaipur MI Road,Jaipur,Rajasthan,North,2017-04-05
+B011,Lucknow Gomti Nagar,Lucknow,Uttar Pradesh,North,2018-06-20
+B012,Kochi Marine Drive,Kochi,Kerala,South,2019-10-11
